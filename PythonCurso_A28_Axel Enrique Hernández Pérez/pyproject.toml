@@ -1,0 +1,3 @@
+[tool.pytest.ini_options]
+testpaths = ["Sesion 3", "Sesion4"]
+pythonpath = [".", "Sesion 3/poke_api", "Sesion4"]

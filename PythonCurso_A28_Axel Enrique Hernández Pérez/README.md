@@ -21,7 +21,6 @@ ejercicios prácticos y pruebas unitarias.
     `src/ejercicios_inyeccion.py`, `tests/`, `main.py` y `requirements.txt`).
   - `complementarios/` (`models/cliente.py`, `tests/test_cliente.py`,
     `inyeccion/` y `ejemplo_contenedor.py`).
-- **Sesión 5 (`Sesion 5/`):** carpeta preparada para la próxima sesión.
 
 ---
 
